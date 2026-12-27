@@ -1,0 +1,50 @@
+#task4
+for i in range(1, 21):
+    if i % 2 == 0:
+        print(i, "Even")
+    else:
+        print(i, "Odd")
+for i in range(1, 51):
+    if i % 5 == 0:
+        print(i)
+for i in range(1, 31):
+    if i % 3 == 0:
+        print("Fizz")
+    else:
+        print(i)
+for i in range(1, 101):
+    if i % 10 == 0:
+        print(i, "Multiple of 10")
+n = int(input("Enter a number: "))
+
+for i in range(1, n + 1):
+    if i > 0:
+        print(i, "Positive")
+    else:
+        print(i, "Zero")
+for i in range(1, 21):
+    if i > 10:
+        print(i, "High")
+    else:
+        print(i, "Low")
+for i in range(1, 51):
+    if i > 20 and i % 2 != 0:
+        print(i) 
+for i in range(1, 101):
+    if i % 3 == 0 and i % 5 == 0:
+        print(i, "Divisible by Both")
+for i in range(1, 31):
+    if i % 2 == 0:
+        print(i ** 2)
+    else:
+        print(i ** 3)
+n = int(input("Enter a number: "))
+total = 0
+
+for i in range(1, n + 1):
+    total = total + i
+
+if total > 100:
+    print("High Sum")
+else:
+    print("Low Sum")
